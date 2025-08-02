@@ -5,7 +5,7 @@
   "main": "index.html",
   "scripts": {
     "dev": "python -m http.server 3000",
-    "build": "echo 'Static site - no build needed'"
+    "build": "mkdir -p public && cp *.html public/ && cp -r assets public/ 2>/dev/null || true"
   },
   "keywords": ["glowshelf", "legal", "privacy", "terms"],
   "author": "GlowShelf Team",
