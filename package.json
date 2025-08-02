@@ -1,0 +1,13 @@
+{
+  "name": "glowshelf-legal",
+  "version": "1.0.0",
+  "description": "Legal pages for GlowShelf mobile app",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["glowshelf", "legal", "privacy", "terms"],
+  "author": "GlowShelf Team",
+  "license": "MIT"
+}
